@@ -14,15 +14,11 @@ export const { handlers, signIn, signOut, auth } = NextAuth({
           type: "password",
         },
       },
-      authorize: (credentials, req) => {
-        console.log(credentials)
-        return {
-          id: "1",
-          email: credentials?.email || "sujan.2008@gmail.com",
-          password: credentials?.password || "alskdjaklsdj",
-        };
-      },
+      authorize:(a)=>{
+        console.log(a)
+        return null
+      }
+      
     }),
   ],
 });
-
